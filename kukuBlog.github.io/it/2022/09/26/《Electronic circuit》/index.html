@@ -1,0 +1,1232 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN,en,it" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="apple-touch-icon" sizes="76x76" href="/kukuBlog.github.io/img/logo.png">
+  <link rel="icon" href="/kukuBlog.github.io/img/logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="kukutx">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="电路电子电路的简介电路（electrical circuit），是一个为了完成某种功能或者任务由一系列电子器件和导线组成的，按一定方式连接起来的电流通路。这些功能比如：强电电路，实现电能的传输、分配与转换；弱电线路，实现电信号的传输、分配与转换等。本质上是由闭合回路组成的网络，为电流提供返回路径； 电路一般由电源(或者信号源)、负载和中间环节三部分组成。一般是以导线(金属)将电气，电子元件用特定方">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Electronic circuit">
+<meta property="og:url" content="https://kukutx.github.io/kukuBlog.github.io/it/2022/09/26/%E3%80%8AElectronic%20circuit%E3%80%8B/index.html">
+<meta property="og:site_name" content="kukutxBlog">
+<meta property="og:description" content="电路电子电路的简介电路（electrical circuit），是一个为了完成某种功能或者任务由一系列电子器件和导线组成的，按一定方式连接起来的电流通路。这些功能比如：强电电路，实现电能的传输、分配与转换；弱电线路，实现电信号的传输、分配与转换等。本质上是由闭合回路组成的网络，为电流提供返回路径； 电路一般由电源(或者信号源)、负载和中间环节三部分组成。一般是以导线(金属)将电气，电子元件用特定方">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="http://www.huashetianzu.com/wp-content/uploads/2020/03/Z110201.jpg">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:42e80c68-2493-3ae3-909a-de7bc2ad554f/t17-2-1.2020-06-06-11-54-50">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:c4932dc0-9500-39de-bc50-a7d07b55363f/t17-2-2.2020-06-06-11-54-37">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:57a3f7f2-2497-315b-bb07-f0fcdb3ba452/t17-2-3.2020-06-06-11-53-26">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:8c5619cc-11ad-3b9c-a128-5d71ab62dc83/t17-2-4.2020-06-06-11-54-36">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:4d278970-cb02-3360-a24e-55def6c7337c/t17-2-5.2020-06-06-11-54-34">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:2b2913d3-dd53-3bad-b377-76c60c6d81fc/t17-2-6.2020-06-06-11-54-32">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:7a5512e8-418c-3a80-811b-ee51e6ed78f4/t17-2-7.2020-06-06-11-54-30">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:7a13fd85-c421-3606-b494-c1ade57628ad/t17-2-8.2020-06-06-11-54-29">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:b03c5172-89a3-30d4-a837-bbab99f791a1/t17-2-9.2020-06-06-11-54-27">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:b877b488-4eb2-3850-95ce-3b7f35dd502f/t17-2-10.2020-06-06-11-54-48">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:45640195-3c26-3671-8d22-9b944307ac95/t17-2-11.2020-06-06-11-54-47">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:1932d63a-abef-391e-b647-0f9be8c13842/t17-2-12.2020-06-06-11-54-45">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:9417422a-be51-3c99-b1c2-100d6fc5c9a2/t17-2-13.2020-06-06-11-54-44">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:37c1b909-a22e-393d-b3c2-31330902a685/t17-2-14.2020-06-06-11-54-42">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:a04aa77b-0594-32c7-90d9-c64859d38240/t17-2-15.2020-06-06-11-54-41">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:2a203f2e-0186-3a16-87b7-1ed1f7a3374d/t17-2-16.2020-06-06-11-54-39">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:15471143-88dd-38a0-b002-30afdc94accd/t17-2-17.2020-06-06-11-53-30">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:cce76b5d-efa5-3aa1-8199-6faade006d79/t17-2-18.2020-06-06-11-53-28">
+<meta property="og:image" content="https://bkimg.cdn.bcebos.com/pic/9213b07eca80653882ab4ba897dda144ac3482cc?x-bce-process=image/resize,m_lfit,w_440,limit_1/format,f_auto">
+<meta property="og:image" content="https://bkimg.cdn.bcebos.com/pic/5bafa40f4bfbfbed205e644c79f0f736afc31ff9?x-bce-process=image/resize,m_lfit,w_440,limit_1/format,f_auto">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:42e80c68-2493-3ae3-909a-de7bc2ad554f/t17-2-1.2020-06-06-11-54-50">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:c4932dc0-9500-39de-bc50-a7d07b55363f/t17-2-2.2020-06-06-11-54-37">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:57a3f7f2-2497-315b-bb07-f0fcdb3ba452/t17-2-3.2020-06-06-11-53-26">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:8c5619cc-11ad-3b9c-a128-5d71ab62dc83/t17-2-4.2020-06-06-11-54-36">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:4d278970-cb02-3360-a24e-55def6c7337c/t17-2-5.2020-06-06-11-54-34">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:2b2913d3-dd53-3bad-b377-76c60c6d81fc/t17-2-6.2020-06-06-11-54-32">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:7a5512e8-418c-3a80-811b-ee51e6ed78f4/t17-2-7.2020-06-06-11-54-30">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:7a13fd85-c421-3606-b494-c1ade57628ad/t17-2-8.2020-06-06-11-54-29">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:b03c5172-89a3-30d4-a837-bbab99f791a1/t17-2-9.2020-06-06-11-54-27">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:b877b488-4eb2-3850-95ce-3b7f35dd502f/t17-2-10.2020-06-06-11-54-48">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:45640195-3c26-3671-8d22-9b944307ac95/t17-2-11.2020-06-06-11-54-47">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:1932d63a-abef-391e-b647-0f9be8c13842/t17-2-12.2020-06-06-11-54-45">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:9417422a-be51-3c99-b1c2-100d6fc5c9a2/t17-2-13.2020-06-06-11-54-44">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:37c1b909-a22e-393d-b3c2-31330902a685/t17-2-14.2020-06-06-11-54-42">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:a04aa77b-0594-32c7-90d9-c64859d38240/t17-2-15.2020-06-06-11-54-41">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:2a203f2e-0186-3a16-87b7-1ed1f7a3374d/t17-2-16.2020-06-06-11-54-39">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:15471143-88dd-38a0-b002-30afdc94accd/t17-2-17.2020-06-06-11-53-30">
+<meta property="og:image" content="https://www.sapere.it/dam/jcr:cce76b5d-efa5-3aa1-8199-6faade006d79/t17-2-18.2020-06-06-11-53-28">
+<meta property="article:published_time" content="2022-09-26T01:07:39.000Z">
+<meta property="article:modified_time" content="2022-09-26T01:26:31.110Z">
+<meta property="article:author" content="kukutx">
+<meta property="article:tag" content="原创">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="http://www.huashetianzu.com/wp-content/uploads/2020/03/Z110201.jpg">
+  
+  
+  <title>Electronic circuit - kukutxBlog</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_hj8rtnfg7um.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+
+
+<link  rel="stylesheet" href="/kukuBlog.github.io/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/kukuBlog.github.io/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/kukuBlog.github.io/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/kukuBlog.github.io/css/test/scrollbar.css">
+<link rel="stylesheet" href="/kukuBlog.github.io/css/test/indeximg-hover.css">
+<link rel="stylesheet" href="//cdn.jsdelivr.net/gh/EmoryHuang/BlogBeautify@1.1/shubiao.css">
+<link rel="stylesheet" href="//cdn.jsdelivr.net/gh/EmoryHuang/BlogBeautify@1.1/scroll.css">
+<link rel="stylesheet" href="//cdn.jsdelivr.net/gh/EmoryHuang/BlogBeautify@1.1/gradient.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    var CONFIG = {"hostname":"kukutx.github.io","root":"/kukuBlog.github.io/","version":"1.8.14","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":null,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/kukuBlog.github.io/local-search.xml"};
+  </script>
+  <script  src="/kukuBlog.github.io/js/utils.js" ></script>
+  <script  src="/kukuBlog.github.io/js/color-schema.js" ></script>
+
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/kukuBlog.github.io/">
+      <strong>kukutx99</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/kukuBlog.github.io/">
+                <i class="iconfont icon-home-fill"></i>
+                首页
+
+              <!--以上的部分是一级导航的部分-->
+              <!--这里判断有没有二级菜单，有的话遍历出二级菜单（就是竖着的那部分）-->
+              
+
+              <!-- 这里未来实现双语言切换功能 -->
+              <!--谷歌自动翻译插件，把button放在右下角-->    <!-- 这里得实现控件大小自适应 -->
+              <div id="google_translate_element" style="position:absolute;bottom:18px;right:10px;z-index:2000;opacity:0.7"></div>
+              <script>
+              function googleTranslateElementInit() {
+                new google.translate.TranslateElement(
+                  {
+                          //pageLanguage: 'en',
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+                  }, 
+                  'google_translate_element'
+                );
+                
+              }
+              </script>
+              <!--谷歌被墙，原来是translate.google.com，现在用cn-->
+              <script src="https://translate.google.cn/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/kukuBlog.github.io/archives/">
+                <i class="iconfont icon-archive-fill"></i>
+                归档
+
+              <!--以上的部分是一级导航的部分-->
+              <!--这里判断有没有二级菜单，有的话遍历出二级菜单（就是竖着的那部分）-->
+              
+
+              <!-- 这里未来实现双语言切换功能 -->
+              <!--谷歌自动翻译插件，把button放在右下角-->    <!-- 这里得实现控件大小自适应 -->
+              <div id="google_translate_element" style="position:absolute;bottom:18px;right:10px;z-index:2000;opacity:0.7"></div>
+              <script>
+              function googleTranslateElementInit() {
+                new google.translate.TranslateElement(
+                  {
+                          //pageLanguage: 'en',
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+                  }, 
+                  'google_translate_element'
+                );
+                
+              }
+              </script>
+              <!--谷歌被墙，原来是translate.google.com，现在用cn-->
+              <script src="https://translate.google.cn/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" target="_self" href="javascript:;" role="button"
+                 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="iconfont icon-category-fill"></i>
+                分类
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/kukuBlog.github.io/categories/">
+                    <i class="icofont-abc"></i>
+                    全部
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/kukuBlog.github.io/categories/%E7%94%9F%E6%B4%BB/">
+                    <i class="icofont-love"></i>
+                    生活
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/kukuBlog.github.io/categories/%E7%AC%94%E8%AE%B0/">
+                    <i class="icofont-notebook"></i>
+                    🖊笔记
+                  </a>
+                
+              </div>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/kukuBlog.github.io/tags/">
+                <i class="iconfont icon-tags-fill"></i>
+                标签
+
+              <!--以上的部分是一级导航的部分-->
+              <!--这里判断有没有二级菜单，有的话遍历出二级菜单（就是竖着的那部分）-->
+              
+
+              <!-- 这里未来实现双语言切换功能 -->
+              <!--谷歌自动翻译插件，把button放在右下角-->    <!-- 这里得实现控件大小自适应 -->
+              <div id="google_translate_element" style="position:absolute;bottom:18px;right:10px;z-index:2000;opacity:0.7"></div>
+              <script>
+              function googleTranslateElementInit() {
+                new google.translate.TranslateElement(
+                  {
+                          //pageLanguage: 'en',
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+                  }, 
+                  'google_translate_element'
+                );
+                
+              }
+              </script>
+              <!--谷歌被墙，原来是translate.google.com，现在用cn-->
+              <script src="https://translate.google.cn/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/kukuBlog.github.io/about/">
+                <i class="iconfont icon-user-fill"></i>
+                关于
+
+              <!--以上的部分是一级导航的部分-->
+              <!--这里判断有没有二级菜单，有的话遍历出二级菜单（就是竖着的那部分）-->
+              
+
+              <!-- 这里未来实现双语言切换功能 -->
+              <!--谷歌自动翻译插件，把button放在右下角-->    <!-- 这里得实现控件大小自适应 -->
+              <div id="google_translate_element" style="position:absolute;bottom:18px;right:10px;z-index:2000;opacity:0.7"></div>
+              <script>
+              function googleTranslateElementInit() {
+                new google.translate.TranslateElement(
+                  {
+                          //pageLanguage: 'en',
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+                  }, 
+                  'google_translate_element'
+                );
+                
+              }
+              </script>
+              <!--谷歌被墙，原来是translate.google.com，现在用cn-->
+              <script src="https://translate.google.cn/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/kukuBlog.github.io/links/">
+                <i class="iconfont icon-link-fill"></i>
+                友链
+
+              <!--以上的部分是一级导航的部分-->
+              <!--这里判断有没有二级菜单，有的话遍历出二级菜单（就是竖着的那部分）-->
+              
+
+              <!-- 这里未来实现双语言切换功能 -->
+              <!--谷歌自动翻译插件，把button放在右下角-->    <!-- 这里得实现控件大小自适应 -->
+              <div id="google_translate_element" style="position:absolute;bottom:18px;right:10px;z-index:2000;opacity:0.7"></div>
+              <script>
+              function googleTranslateElementInit() {
+                new google.translate.TranslateElement(
+                  {
+                          //pageLanguage: 'en',
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+                  }, 
+                  'google_translate_element'
+                );
+                
+              }
+              </script>
+              <!--谷歌被墙，原来是translate.google.com，现在用cn-->
+              <script src="https://translate.google.cn/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" target="_self" href="javascript:;" role="button"
+                 data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="iconfont icon-pen"></i>
+                language
+              </a>
+              <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/kukuBlog.github.io/zh-CN/">
+                    <i class="icofont-notebook"></i>
+                    CN
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/kukuBlog.github.io/it/">
+                    <i class="icofont-notebook"></i>
+                    IT
+                  </a>
+                
+                  
+                  
+                  
+                  <a class="dropdown-item" href="/kukuBlog.github.io/en/">
+                    <i class="icofont-notebook"></i>
+                    EN
+                  </a>
+                
+              </div>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              &nbsp;<i class="iconfont icon-search"></i>&nbsp;
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">&nbsp;<i
+                class="iconfont icon-dark" id="color-toggle-icon"></i>&nbsp;</a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/kukuBlog.github.io/img/default-2.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="Electronic circuit"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2022-09-26 03:07" pubdate>
+          26 settembre 2022 am
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          15k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          127 分钟
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> 次
+        </span>
+        
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <!-- SEO header -->
+            <h1 style="display: none">Electronic circuit</h1>
+            
+            <div class="markdown-body">
+              
+              <h1 id="电路"><a href="#电路" class="headerlink" title="电路"></a>电路</h1><h2 id="电子电路的简介"><a href="#电子电路的简介" class="headerlink" title="电子电路的简介"></a>电子电路的简介</h2><p><strong>电路</strong>（electrical circuit），是一个为了完成某种功能或者任务由一系列电子器件和导线组成的，按一定方式连接起来的电流通路。这些功能比如：强电电路，实现电能的传输、分配与转换；弱电线路，实现电信号的传输、分配与转换等。本质上是由闭合回路组成的网络，为电流提供返回路径；</p>
+<p>电路一般由电源(或者信号源)、负载和中间环节三部分组成。一般是以导线(金属)将电气，电子元件用特定方式组成导电回路称为电路，且至少须有一个封闭路径。在电路输入端加上电源使输入端产生电势差，电路连通时即可工作。其中电源(信号源)是将其他形式的能量或信号转换为电能或电信号的装置。负载是使用电能或者将电能转换为其他形式能量的装置。中间环节联接电源与负载之间，是传送、控制电能或电信号的部分。</p>
+<p>电路可以实现电能的传输、分配和转换，还可以实现信号的传输与处理。电路通常由电源、负载和中间环节三部分组成。电流的存在可以通过一些仪器测试出来，如电压表或电流表偏转、灯泡发光等。按照流过的电流性质，一般把它分为两种：直流电通过的电路称为“直流电路”，交流电通过的电路称为“交流电路”。根据一定的任务,把所需的器件,用导线相连即组成电路。电路是电力系统、控制系统、通信系统、计算机硬件等电系统的主要组成部分,起着电能和电信号的产生、传输、转换、控制、处理和储存等作用。</p>
+<p>最简单的电路，是由电源，用电器（负载），中间环节（导线，开关等元器件）三部分组成。电路导通时叫做通路，断开时叫开路。只有通路，电路中才有电流通过。电路某一处断开叫做断路或者开路。如果电路中电源正负极间没有负载而是直接接通叫做短路，这种情况是决不允许的。另有一种短路是指某个元件的两端直接接通，此时电流从直接接通处流经而不会经过该元件，这种情况叫做该元件短路。开路（或断路）是允许的，而第一种短路决不允许，因为电源的短路会导致电源烧坏，用电器短路会导致用电器、电表等无法正常工作现象的发生。 电路是电流所流经的路径,或称电子回路，是由电气设备和元器件（用电器），按一定方式联接起来。如电阻、电容、电感、二极管、三极管、电源和开关等，构成的网络。电路规模的大小，可以相差很大，小到硅片上的集成电路，大到高低压输电网。根据所处理信号的不同，电子电路可以分为模拟电路和数字电路。</p>
+<p>电流在其中流动的闭合导体链，电流是带电粒子的连续流，只能在由不间断的导电元件链形成的电路中流动。电路中必须有一个发电机，例如电池，能够移动电荷。电流的通过用于携带能量和信息。在手电筒中，电池的能量被传输到点亮的灯泡。在电话电路中，流经它的电流，由我们的声音调制，携带信息，使我们能够远距离交谈</p>
+<h2 id="电流"><a href="#电流" class="headerlink" title="电流"></a>电流</h2><p>电流在电路中流动的<em>强度</em>相当于水道的流速。事实上，电流强度表示在给定时间间隔内穿过电路任何部分的电荷数。这个量级以安培 (A) 为单位：1 A 相当于每秒大约 60 亿个电子：这是一个非常大的数字，原因很简单，一个电子所拥有的电荷非常小。为了给我们一个概念，假设 1 A 大约是手电筒中必须流过的电流才能使灯泡亮起。要运行电力机车，需要更大的电流，大约 1,000 A。更大的电流，大约 100,000 A，但持续时间很短，是雷击时产生的电流。但即使是非常微弱的电流也可能非常重要。例如，电流是必不可少的，当我们阅读时，电流通过我们神经系统纤维形成的回路将信息从眼睛传递到大脑；或者强度在十亿分之一到百万分之一安培之间的那些，它们使计算机中包含的数百万个电子电路（<em>微芯片</em>）工作。</p>
+<h2 id="电路的电流、电压和电阻"><a href="#电路的电流、电压和电阻" class="headerlink" title="电路的电流、电压和电阻"></a>电路的电流、电压和电阻</h2><p>电路中流动的电流强度取决于什么？有两个基本因素：发电机的<em>电压</em>，它代表发电机推动电荷通过电路的力，以及电路提供给电流通过的电阻，称为<em>电阻</em>。</p>
+<p>更准确地说，根据定律，电流的强度 (I) 与发电机的电压 (V) 成正比，与电路的电阻 (R) 成反比</p>
+<p>I &#x3D; V &#x2F; R。</p>
+<p>电流以安培为单位，电压以伏特 (V) 为单位，电阻以欧姆 (Ω) 为单位。</p>
+<p>举个例子，如果</p>
+<p>让我们举一个使用几伏电池的例子。 如果您触摸两极（末端），您的身体将充当导体并闭合电路。 鉴于皮肤的电阻非常大 - 在十万到一百万欧姆之间 - 通过它的电流是百万分之几安培，也就是说，非常微弱且根本不危险。 另一方面，如果触摸 220 V 插座的两极，电流会更加强烈，而且肯定是有害的，尤其是在皮肤潮湿的情况下，因此其电阻要低得多。</p>
+<h2 id="电气短路"><a href="#电气短路" class="headerlink" title="电气短路"></a>电气短路</h2><p>通过用金属线连接发电机的两极，会产生短路，即电阻非常低的电路，其中流过非常强的电流，从而产生强烈的热量。这种类型的连接可能会损坏发电机，甚至无法修复。例如，如果电网的两极之间发生短路，甚至可能发生火灾。</p>
+<h2 id="类型及概念"><a href="#类型及概念" class="headerlink" title="类型及概念"></a>类型及概念</h2><ul>
+<li>电源电路：产生各种电子电路的所需求电源。</li>
+<li>电子电路：由电子器件，电源，连接导线和开关组成的。</li>
+<li>基频电路：基频，低频率，使用基频元件。</li>
+<li>高频电路：高频，高频率，使用高频元件。</li>
+<li>被动元件：如电阻、电容、电感、二极体…等，有分基频被动元件、高频被动元件。</li>
+<li>主动元件：如电晶体、微处理器这些有分基频主动元件、高频主动元件。</li>
+<li>微处理器电路：亦称微控制器电路，形成计算机、游戏机、各式各样家庭电器、鼠标、键盘等等。</li>
+<li>电脑电路：为微处理器电路进阶电路，桌面电脑、笔记本电脑、手机等等。</li>
+<li>通讯电路：电话、手机、有线网路、有线传送、无线网络、红外线等等。</li>
+<li>显示器电路：电视、显示器。</li>
+<li>光电电路：太阳能电路。</li>
+<li>电机电路：常运用於大电源设备、电力设备、运输设备、医疗设备、工业设备。</li>
+</ul>
+<h2 id="电路的组成"><a href="#电路的组成" class="headerlink" title="电路的组成"></a>电路的组成</h2><p>电路由电源、开关、连接导线和电子器件器四大部分组成。实际应用的电路都比较复杂，因此，为了便于分析电路的实质，通常用符号表示组成电路实际原件及其连接线，即画成所谓电路图。其中导线和辅助设备合称为中间环节。</p>
+<p>电源是提供电能的设备。电源的功能是把非电能转变成电能。例如，电池是把化学能转变成电能；发电机是把机械能转变成电能。由于非电能的种类很多，转变成电能的方式也很多。电源分为电压源与电流源两种，只允许同等大小的电压源并联，同样也只允许同等大小的电流源串联，电压源不能短路，电流源不能断路。</p>
+<p>在电路中使用电能的各种设备统称为负载。负载的功能是把电能转变为其他形式能。例如，电炉把电能转变为热能；电动机把电能转变为机械能，等等。通常使用的照明器具、家用电器、机床等都可称为负载。</p>
+<p>连接导线用来把电源、负载和其他辅助设备连接成一个闭合回路，起着传输电能的作用。</p>
+<p><strong>辅助设备</strong>是用来实现对电路的控制、分配、保护及测量等作用的。辅助设备包括各种开关、熔断器、万用表、电压表以及示波器等。</p>
+<h2 id="串联电路"><a href="#串联电路" class="headerlink" title="串联电路"></a>串联电路</h2><p>串联是连接电路元件的基本方式之一。将电路元件(如电阻、电容、电感,用电器等)按照顺序首尾连接，</p>
+<p><img src="http://www.huashetianzu.com/wp-content/uploads/2020/03/Z110201.jpg" srcset="/kukuBlog.github.io/img/loading.gif" lazyload></p>
+<p>将各用电器串联起来组成的电路叫串联电路。</p>
+<p>特点：</p>
+<ul>
+<li>开关在任何位置控制整个电路，即其作用与所在的位置无关。电流只有一条通路，经过一盏灯的电流一定经过另一盏灯。如果熄灭一盏灯，另一盏灯一定熄灭。</li>
+<li>优点：在一个电路中， 若想通过一个开关控制所有电器， 即可使用串联的电路；</li>
+<li>缺点：只要有某一处断开，整个电路就成为断路。 即所相串联的电子元件不能正常工作。</li>
+<li>串联电路中总电阻等于各电子元件的电阻和，各处电流相等，总电压等于各处电压之和。</li>
+</ul>
+<h2 id="并联电路"><a href="#并联电路" class="headerlink" title="并联电路"></a>并联电路</h2><p><img src="data:image/jpeg;base64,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" srcset="/kukuBlog.github.io/img/loading.gif" lazyload></p>
+<p>并联电路是使在构成并联的电路元件间电流有一条以上的相互独立通路，为电路组成二种基本的方式之一。例如，一个包含两个电灯泡和一个9 V电池的简单电路。若两个电灯泡分别由两组导线分开地连接到电池，则两灯泡为并联。</p>
+<p>特点：</p>
+<ul>
+<li>用电器之间互不影响。一条支路上的用电器损坏，其他支路不受影响。 [4]</li>
+</ul>
+<h2 id="电路中物理学"><a href="#电路中物理学" class="headerlink" title="电路中物理学"></a>电路中物理学</h2><p>电路的作用是进行电能与其它形式的能量之间的相互转换。因此，用一些物理量来表示电路的状态及各部分之间能量转换的相互关系。</p>
+<h2 id="电子器件符号表"><a href="#电子器件符号表" class="headerlink" title="电子器件符号表"></a>电子器件符号表</h2><table>
+<thead>
+<tr>
+<th align="center"><strong>CEI标准规定的接线图图形符号</strong></th>
+<th align="center"></th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><strong>名称</strong></td>
+<td align="center"><strong>符号</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>直流电</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:42e80c68-2493-3ae3-909a-de7bc2ad554f/t17-2-1.2020-06-06-11-54-50"><img src="https://www.sapere.it/dam/jcr:42e80c68-2493-3ae3-909a-de7bc2ad554f/t17-2-1.2020-06-06-11-54-50" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>整流正弦电流</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:c4932dc0-9500-39de-bc50-a7d07b55363f/t17-2-2.2020-06-06-11-54-37"><img src="https://www.sapere.it/dam/jcr:c4932dc0-9500-39de-bc50-a7d07b55363f/t17-2-2.2020-06-06-11-54-37" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>正弦交流电</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:57a3f7f2-2497-315b-bb07-f0fcdb3ba452/t17-2-3.2020-06-06-11-53-26"><img src="https://www.sapere.it/dam/jcr:57a3f7f2-2497-315b-bb07-f0fcdb3ba452/t17-2-3.2020-06-06-11-53-26" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>未电连接的导体</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:8c5619cc-11ad-3b9c-a128-5d71ab62dc83/t17-2-4.2020-06-06-11-54-36"><img src="https://www.sapere.it/dam/jcr:8c5619cc-11ad-3b9c-a128-5d71ab62dc83/t17-2-4.2020-06-06-11-54-36" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>电连接的导体</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:4d278970-cb02-3360-a24e-55def6c7337c/t17-2-5.2020-06-06-11-54-34"><img src="https://www.sapere.it/dam/jcr:4d278970-cb02-3360-a24e-55def6c7337c/t17-2-5.2020-06-06-11-54-34" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>接地连接</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:2b2913d3-dd53-3bad-b377-76c60c6d81fc/t17-2-6.2020-06-06-11-54-32"><img src="https://www.sapere.it/dam/jcr:2b2913d3-dd53-3bad-b377-76c60c6d81fc/t17-2-6.2020-06-06-11-54-32" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>电阻器</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:7a13fd85-c421-3606-b494-c1ade57628ad/t17-2-8.2020-06-06-11-54-29"><img src="https://www.sapere.it/dam/jcr:7a5512e8-418c-3a80-811b-ee51e6ed78f4/t17-2-7.2020-06-06-11-54-30" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"><img src="https://www.sapere.it/dam/jcr:7a13fd85-c421-3606-b494-c1ade57628ad/t17-2-8.2020-06-06-11-54-29" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>转变</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:b03c5172-89a3-30d4-a837-bbab99f791a1/t17-2-9.2020-06-06-11-54-27"><img src="https://www.sapere.it/dam/jcr:b03c5172-89a3-30d4-a837-bbab99f791a1/t17-2-9.2020-06-06-11-54-27" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>保险丝</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:b877b488-4eb2-3850-95ce-3b7f35dd502f/t17-2-10.2020-06-06-11-54-48"><img src="https://www.sapere.it/dam/jcr:b877b488-4eb2-3850-95ce-3b7f35dd502f/t17-2-10.2020-06-06-11-54-48" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>发电机</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:45640195-3c26-3671-8d22-9b944307ac95/t17-2-11.2020-06-06-11-54-47"><img src="https://www.sapere.it/dam/jcr:45640195-3c26-3671-8d22-9b944307ac95/t17-2-11.2020-06-06-11-54-47" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>电池或蓄电池</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:1932d63a-abef-391e-b647-0f9be8c13842/t17-2-12.2020-06-06-11-54-45"><img src="https://www.sapere.it/dam/jcr:1932d63a-abef-391e-b647-0f9be8c13842/t17-2-12.2020-06-06-11-54-45" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>电压表</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:9417422a-be51-3c99-b1c2-100d6fc5c9a2/t17-2-13.2020-06-06-11-54-44"><img src="https://www.sapere.it/dam/jcr:9417422a-be51-3c99-b1c2-100d6fc5c9a2/t17-2-13.2020-06-06-11-54-44" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>电流计</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:37c1b909-a22e-393d-b3c2-31330902a685/t17-2-14.2020-06-06-11-54-42"><img src="https://www.sapere.it/dam/jcr:37c1b909-a22e-393d-b3c2-31330902a685/t17-2-14.2020-06-06-11-54-42" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>电灯</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:a04aa77b-0594-32c7-90d9-c64859d38240/t17-2-15.2020-06-06-11-54-41"><img src="https://www.sapere.it/dam/jcr:a04aa77b-0594-32c7-90d9-c64859d38240/t17-2-15.2020-06-06-11-54-41" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>半导体二极管</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:2a203f2e-0186-3a16-87b7-1ed1f7a3374d/t17-2-16.2020-06-06-11-54-39"><img src="https://www.sapere.it/dam/jcr:2a203f2e-0186-3a16-87b7-1ed1f7a3374d/t17-2-16.2020-06-06-11-54-39" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>晶体管NPN</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:15471143-88dd-38a0-b002-30afdc94accd/t17-2-17.2020-06-06-11-53-30"><img src="https://www.sapere.it/dam/jcr:15471143-88dd-38a0-b002-30afdc94accd/t17-2-17.2020-06-06-11-53-30" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>晶体管PNP</strong></td>
+<td align="center"><a target="_blank" rel="noopener" href="https://www.sapere.it/dam/jcr:cce76b5d-efa5-3aa1-8199-6faade006d79/t17-2-18.2020-06-06-11-53-28"><img src="https://www.sapere.it/dam/jcr:cce76b5d-efa5-3aa1-8199-6faade006d79/t17-2-18.2020-06-06-11-53-28" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="图像"></a></td>
+</tr>
+</tbody></table>
+<hr>
+<h1 id="Circuito-elettronico"><a href="#Circuito-elettronico" class="headerlink" title="Circuito elettronico"></a>Circuito elettronico</h1><h2 id="introduzione"><a href="#introduzione" class="headerlink" title="introduzione"></a>introduzione</h2><p><strong>Un circuito</strong> elettrico è un percorso di corrente composto da una serie di dispositivi elettronici e fili collegati in un certo modo per completare una determinata funzione o compito. Queste funzioni, come ad esempio: circuito a corrente forte, realizzano la trasmissione, distribuzione e conversione di energia elettrica; circuito a corrente debole, realizzano la trasmissione, distribuzione e conversione del segnale elettrico, ecc. Essenzialmente una rete di circuiti chiusi che forniscono un percorso di ritorno per la corrente;</p>
+<p>Il circuito è generalmente composto da tre parti: alimentazione (o sorgente del segnale), carico e collegamenti intermedi. Generalmente, i fili (metalli) vengono utilizzati per combinare componenti elettrici ed elettronici in circuiti conduttivi in un modo specifico e deve esserci almeno un percorso chiuso. L’aggiunta di un alimentatore all’estremità di ingresso del circuito fa sì che l’estremità di ingresso generi una differenza di potenziale e il circuito può funzionare quando è collegato. L’alimentatore (sorgente di segnale) è un dispositivo che converte altre forme di energia o segnali in energia elettrica o segnali elettrici. Un carico è un dispositivo che utilizza energia elettrica o converte l’energia elettrica in altre forme di energia. Il collegamento intermedio è collegato tra l’alimentazione e il carico ed è la parte che trasmette e controlla l’energia elettrica oi segnali elettrici.</p>
+<p>Il circuito può realizzare la trasmissione, la distribuzione e la conversione di energia elettrica e può anche realizzare la trasmissione e l’elaborazione dei segnali. Il circuito di solito è composto da tre parti: alimentazione, carico e collegamenti intermedi. La presenza di corrente può essere verificata da alcuni strumenti, come la deflessione del voltmetro o dell’amperometro, l’illuminazione delle lampadine, ecc. A seconda della natura della corrente che scorre, esso è generalmente diviso in due tipi: il circuito attraverso il quale passa la corrente continua è chiamato “circuito DC”, e il circuito attraverso il quale passa la corrente alternata è chiamato “circuito AC”. Secondo un determinato compito, i dispositivi richiesti sono collegati con fili per formare un circuito. I circuiti sono i componenti principali di sistemi elettrici come sistemi di alimentazione, sistemi di controllo, sistemi di comunicazione e hardware del computer e svolgono il ruolo di generazione, trasmissione, conversione, controllo, elaborazione e immagazzinamento di energia elettrica e segnali elettrici.</p>
+<p>Il circuito più semplice è composto da tre parti: alimentazione, apparecchio elettrico (carico) e collegamenti intermedi (cavi, interruttori e altri componenti). Quando il circuito è acceso, è chiamato percorso, mentre quando è spento, è chiamato circuito aperto. C’è solo un percorso in cui scorre la corrente in un circuito. Un’interruzione in un circuito è chiamata circuito aperto o circuito aperto. Se non c’è carico tra i poli positivo e negativo dell’alimentatore nel circuito, ma è collegato direttamente, si parla di cortocircuito e questa situazione non è mai consentita. Un altro tipo di cortocircuito significa che entrambe le estremità di un componente sono collegate direttamente e la corrente fluisce dal punto di connessione diretta senza passare attraverso il componente.Questa situazione è chiamata cortocircuito del componente. È consentito il circuito aperto (o il circuito aperto), ma il primo tipo di cortocircuito non è mai consentito, perché il cortocircuito dell’alimentazione provocherà l’esaurimento dell’alimentazione e il cortocircuito dell’apparecchio elettrico provocherà l’elettricità apparecchio, contatore elettrico, ecc. non funzionino correttamente. Un circuito è un percorso attraverso il quale scorre la corrente, o un circuito elettronico, che è collegato da apparecchiature e componenti elettrici (apparecchi elettrici) in un certo modo. Come resistori, condensatori, induttori, diodi, transistor, alimentatori e interruttori, ecc., costituiscono una rete. La dimensione del circuito può variare notevolmente, piccolo come un circuito integrato su un wafer di silicio, grande come una rete di trasmissione ad alta e bassa tensione. A seconda dei diversi segnali elaborati, i circuiti elettronici possono essere suddivisi in circuiti analogici e circuiti digitali.</p>
+<p>Una catena conduttrice chiusa in cui scorre una corrente elettrica, che è un flusso continuo di particelle cariche che può fluire solo in un circuito formato da una catena ininterrotta di elementi conduttori. Ci deve essere un generatore nel circuito, come una batteria, in grado di spostare la carica. Il passaggio dell’elettricità è utilizzato per trasportare energia e informazioni. In una torcia, la potenza della batteria viene trasferita alla lampadina. In un circuito telefonico, la corrente che lo attraversa, modulata dalla nostra voce, trasporta informazioni che ci permettono di conversare su lunghe distanze</p>
+<h2 id="Corrente"><a href="#Corrente" class="headerlink" title="Corrente"></a>Corrente</h2><p><em>La forza</em> della corrente che scorre in un circuito è equivalente alla portata di un corso d’acqua. Infatti, l’amperaggio rappresenta il numero di cariche che passano attraverso qualsiasi parte di un circuito in un dato intervallo di tempo. Questa grandezza si misura in ampere (A): 1 A equivale a circa 6 miliardi di elettroni al secondo: si tratta di un numero molto grande per il semplice motivo che un elettrone ha una carica molto piccola. Per darci un’idea, diciamo che 1 A è circa la quantità di corrente che deve fluire in una torcia per mantenere la lampadina accesa. Per far funzionare una locomotiva elettrica è necessaria una corrente maggiore, circa 1.000 A. Una corrente molto più grande, circa 100.000 A, ma di breve durata, è la corrente che si verifica durante un fulmine. Ma anche correnti molto deboli possono essere molto significative. Le correnti elettriche, ad esempio, sono essenziali quando leggiamo, passando informazioni dagli occhi al cervello attraverso circuiti formati dalle fibre del nostro sistema nervoso; o quelli con intensità compresa tra un miliardesimo e un milionesimo di ampere, che rendono il milioni di circuiti elettronici ( <em>microchip</em> ) contenuti nei computer funzionano.</p>
+<h2 id="Corrente-tensione-e-resistenza-dei-circuiti"><a href="#Corrente-tensione-e-resistenza-dei-circuiti" class="headerlink" title="Corrente, tensione e resistenza dei circuiti"></a>Corrente, tensione e resistenza dei circuiti</h2><p>Da cosa dipende la forza della corrente che scorre nel circuito? Ci sono due fattori fondamentali: la <em>tensione</em> del generatore, che rappresenta la forza con cui il generatore spinge la carica attraverso il circuito, e la resistenza che il circuito fornisce al flusso di corrente, chiamata <em>resistenza</em> .</p>
+<p>Più precisamente, secondo la legge, l’intensità della corrente (I) è proporzionale alla tensione (V) del generatore ed inversamente proporzionale alla resistenza (R) del circuito</p>
+<p>I &#x3D; V &#x2F; R。</p>
+<p>La corrente è misurata in ampere, la tensione è misurata in volt (V) e la resistenza è misurata in ohm (Ω).</p>
+<p>Ad esempio, se</p>
+<p>Facciamo un esempio usando batterie da pochi volt. Se tocchi i poli (estremità), il tuo corpo funge da conduttore e chiude il circuito. Dato che la pelle ha una resistenza elettrica molto elevata - tra centomila e un milione di ohm - la corrente che la attraversa è di pochi milionesimi di ampere, vale a dire molto debole e per nulla pericolosa. Se invece si toccano i poli di una presa a 220 V, la corrente sarà più intensa e sicuramente dannosa, soprattutto se la pelle è bagnata, quindi la sua resistenza è molto più bassa.</p>
+<h2 id="cortocircuito-elettrico"><a href="#cortocircuito-elettrico" class="headerlink" title="cortocircuito elettrico"></a>cortocircuito elettrico</h2><p>Collegando i poli di un generatore con fili metallici, si crea un cortocircuito, un circuito a bassissima resistenza, in cui scorre una corrente molto forte, creando calore intenso. Questo tipo di collegamento può danneggiare irreparabilmente il generatore. Ad esempio, se c’è un cortocircuito tra i poli della rete, può verificarsi anche un incendio.</p>
+<h2 id="Tipi-e-concetti"><a href="#Tipi-e-concetti" class="headerlink" title="Tipi e concetti"></a>Tipi e concetti</h2><ul>
+<li>Circuito di alimentazione: la potenza richiesta per generare vari circuiti elettronici.</li>
+<li>Circuito elettronico: composto da dispositivi elettronici, alimentatori, cavi di collegamento e interruttori.</li>
+<li>Circuito di frequenza fondamentale: frequenza fondamentale, bassa frequenza, utilizzando componenti di frequenza fondamentali.</li>
+<li>Circuito ad alta frequenza: alta frequenza, alta frequenza, utilizzando componenti ad alta frequenza.</li>
+<li>Componenti passivi: come resistori, condensatori, induttori, diodi, ecc., ci sono componenti passivi per la frequenza fondamentale e componenti passivi per l’alta frequenza.</li>
+<li>Componenti attivi: come transistor e microprocessori, ci sono componenti attivi di frequenza di sottobase e componenti attivi ad alta frequenza.</li>
+<li>Circuito a microprocessore: noto anche come circuito a microcontrollore, forma computer, console di gioco, vari elettrodomestici, mouse, tastiere, ecc.</li>
+<li>Circuiti informatici: circuiti avanzati per circuiti a microprocessore, computer desktop, computer notebook, telefoni cellulari, ecc.</li>
+<li>Circuito di comunicazione: telefono, telefono cellulare, rete cablata, trasmissione cablata, rete wireless, infrarossi, ecc.</li>
+<li>Circuito di visualizzazione: TV, monitor.</li>
+<li>Circuiti fotoelettrici: Circuiti solari.</li>
+<li>Circuito motore: spesso utilizzato in apparecchiature elettriche di grandi dimensioni, apparecchiature elettriche, apparecchiature di trasporto, apparecchiature mediche, apparecchiature industriali.</li>
+</ul>
+<h2 id="La-composizione-del-circuito"><a href="#La-composizione-del-circuito" class="headerlink" title="La composizione del circuito"></a>La composizione del circuito</h2><p>Il circuito è composto da quattro parti principali: alimentazione, interruttore, cavo di collegamento e dispositivo elettronico. I circuiti utilizzati nelle applicazioni pratiche sono relativamente complessi, pertanto, per facilitare l’analisi dell’essenza del circuito, vengono solitamente utilizzati simboli per rappresentare i componenti reali del circuito e le loro linee di collegamento, ovvero un cosiddetto circuito diagramma. I cavi e le apparecchiature ausiliarie sono chiamati collettivamente collegamento intermedio.</p>
+<p>Un alimentatore è un dispositivo che fornisce energia elettrica. La funzione dell’alimentatore è di convertire l’energia non elettrica in energia elettrica. Ad esempio, una batteria converte l’energia chimica in energia elettrica; un generatore converte l’energia meccanica in energia elettrica. Poiché ci sono molti tipi di energia non elettrica, ci sono anche molti modi per convertirla in energia elettrica. L’alimentatore è diviso in due tipi: sorgente di tensione e sorgente di corrente. È consentito collegare in parallelo solo sorgenti di tensione della stessa dimensione e solo sorgenti di corrente della stessa dimensione possono essere collegate in serie. La sorgente di tensione non può essere cortocircuitato e la sorgente di corrente non può essere scollegata.</p>
+<p>Vari dispositivi che utilizzano energia elettrica in un circuito sono indicati collettivamente come carichi. La funzione del carico è di convertire l’energia elettrica in altre forme di energia. Ad esempio, i forni elettrici convertono l’energia elettrica in energia termica, i motori elettrici convertono l’energia elettrica in energia meccanica e così via. Gli apparecchi di illuminazione, gli elettrodomestici, le macchine utensili, ecc. di uso comune possono essere chiamati carichi.</p>
+<p>Il cavo di collegamento viene utilizzato per collegare la fonte di alimentazione, il carico e altre apparecchiature ausiliarie in un circuito chiuso, che svolge il ruolo di trasmissione di energia elettrica.</p>
+<p><strong>Le apparecchiature ausiliarie</strong> vengono utilizzate per controllare, distribuire, proteggere e misurare i circuiti. Le apparecchiature ausiliarie includono vari interruttori, fusibili, multimetri, voltmetri e oscilloscopi.</p>
+<h2 id="circuiti-in-serie"><a href="#circuiti-in-serie" class="headerlink" title="circuiti in serie"></a>circuiti in serie</h2><p>La connessione in serie è uno dei modi di base per collegare gli elementi del circuito. Collegare i componenti del circuito (come resistori, condensatori, induttori, apparecchi elettrici, ecc.)</p>
+<p><a target="_blank" rel="noopener" href="https://baike.baidu.com/pic/%E7%94%B5%E8%B7%AF/33197/0/9213b07eca80653882ab4ba897dda144ac3482cc?fr=lemma&fromModule=lemma_content-image&ct=single"><img src="https://bkimg.cdn.bcebos.com/pic/9213b07eca80653882ab4ba897dda144ac3482cc?x-bce-process=image/resize,m_lfit,w_440,limit_1/format,f_auto" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></a></p>
+<p>Un circuito formato collegando in serie vari apparecchi elettrici è chiamato circuito in serie.</p>
+<p>Caratteristiche:</p>
+<ul>
+<li>L’interruttore controlla l’intero circuito in qualsiasi posizione, cioè la sua azione è indipendente dalla sua posizione. C’è un solo percorso per la corrente e la corrente che passa attraverso una lampada deve passare attraverso l’altra lampada. Se una luce si spegne, l’altra deve spegnersi.</li>
+<li>Vantaggi: In un circuito, se vuoi controllare tutti gli elettrodomestici tramite un interruttore, puoi utilizzare un circuito in serie;</li>
+<li>Svantaggio: finché c’è un’interruzione in un punto, l’intero circuito diventa un circuito aperto. Cioè, i componenti elettronici collegati in serie non possono funzionare normalmente.</li>
+<li>La resistenza totale in un circuito in serie è uguale alla somma delle resistenze dei componenti elettronici, la corrente è uguale ovunque e la tensione totale è uguale alla somma delle tensioni ovunque.</li>
+</ul>
+<h2 id="circuito-parallelo"><a href="#circuito-parallelo" class="headerlink" title="circuito parallelo"></a>circuito parallelo</h2><p><a target="_blank" rel="noopener" href="https://baike.baidu.com/pic/%E7%94%B5%E8%B7%AF/33197/0/5bafa40f4bfbfbed205e644c79f0f736afc31ff9?fr=lemma&fromModule=lemma_content-image&ct=single"><img src="https://bkimg.cdn.bcebos.com/pic/5bafa40f4bfbfbed205e644c79f0f736afc31ff9?x-bce-process=image/resize,m_lfit,w_440,limit_1/format,f_auto" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></a></p>
+<p>Un circuito parallelo è uno dei due modi di base per formare un circuito consentendo più di un percorso di corrente indipendente tra gli elementi del circuito che formano una connessione parallela. Ad esempio, un semplice circuito con due lampadine e una batteria da 9 V. Due lampadine sono collegate in parallelo se sono collegate alla batteria separatamente da due serie di fili.</p>
+<p>Caratteristiche:</p>
+<ul>
+<li>Gli apparecchi elettrici non si influenzano a vicenda. Se l’apparecchio elettrico su un ramo è danneggiato, gli altri rami non sono interessati. [4]</li>
+</ul>
+<h2 id="La-fisica-nei-circuiti"><a href="#La-fisica-nei-circuiti" class="headerlink" title="La fisica nei circuiti"></a>La fisica nei circuiti</h2><p>Il ruolo del circuito è quello di eseguire la conversione reciproca tra energia elettrica e altre forme di energia. Pertanto, alcune grandezze fisiche vengono utilizzate per rappresentare lo stato del circuito e il rapporto tra le conversioni di energia tra le varie parti.</p>
+<h2 id="Tabella-dei-simboli-dei-dispositivi-elettronici"><a href="#Tabella-dei-simboli-dei-dispositivi-elettronici" class="headerlink" title="Tabella dei simboli dei dispositivi elettronici"></a>Tabella dei simboli dei dispositivi elettronici</h2><table>
+<thead>
+<tr>
+<th align="center"><strong>Simboli grafici prescritti dalle norme CEI per gli schemi elettrici</strong></th>
+<th align="center"></th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="center"><strong>DENOMINAZIONE</strong></td>
+<td align="center"><strong>SIMBOLO</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>corrente continua</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:42e80c68-2493-3ae3-909a-de7bc2ad554f/t17-2-1.2020-06-06-11-54-50" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>corrente sinusoidale raddrizzata</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:c4932dc0-9500-39de-bc50-a7d07b55363f/t17-2-2.2020-06-06-11-54-37" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>corrente alternata sinusoidale</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:57a3f7f2-2497-315b-bb07-f0fcdb3ba452/t17-2-3.2020-06-06-11-53-26" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>conduttori non connessi elettricamente</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:8c5619cc-11ad-3b9c-a128-5d71ab62dc83/t17-2-4.2020-06-06-11-54-36" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>conduttori connessi elettricamente</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:4d278970-cb02-3360-a24e-55def6c7337c/t17-2-5.2020-06-06-11-54-34" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>collegamento a terra</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:2b2913d3-dd53-3bad-b377-76c60c6d81fc/t17-2-6.2020-06-06-11-54-32" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>resistore</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:7a5512e8-418c-3a80-811b-ee51e6ed78f4/t17-2-7.2020-06-06-11-54-30" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"><img src="https://www.sapere.it/dam/jcr:7a13fd85-c421-3606-b494-c1ade57628ad/t17-2-8.2020-06-06-11-54-29" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>interruttore</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:b03c5172-89a3-30d4-a837-bbab99f791a1/t17-2-9.2020-06-06-11-54-27" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>fusibile</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:b877b488-4eb2-3850-95ce-3b7f35dd502f/t17-2-10.2020-06-06-11-54-48" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>generatore</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:45640195-3c26-3671-8d22-9b944307ac95/t17-2-11.2020-06-06-11-54-47" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>pila o accumulatore</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:1932d63a-abef-391e-b647-0f9be8c13842/t17-2-12.2020-06-06-11-54-45" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>voltmetro</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:9417422a-be51-3c99-b1c2-100d6fc5c9a2/t17-2-13.2020-06-06-11-54-44" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>amperometro</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:37c1b909-a22e-393d-b3c2-31330902a685/t17-2-14.2020-06-06-11-54-42" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>lampada elettrica</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:a04aa77b-0594-32c7-90d9-c64859d38240/t17-2-15.2020-06-06-11-54-41" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>diodo a semiconduttore</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:2a203f2e-0186-3a16-87b7-1ed1f7a3374d/t17-2-16.2020-06-06-11-54-39" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>transistor NPN</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:15471143-88dd-38a0-b002-30afdc94accd/t17-2-17.2020-06-06-11-53-30" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+<tr>
+<td align="center"><strong>transistor PNP</strong></td>
+<td align="center"><img src="https://www.sapere.it/dam/jcr:cce76b5d-efa5-3aa1-8199-6faade006d79/t17-2-18.2020-06-06-11-53-28" srcset="/kukuBlog.github.io/img/loading.gif" lazyload alt="img"></td>
+</tr>
+</tbody></table>
+
+              
+            </div>
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/kukuBlog.github.io/categories/%E7%94%B5%E5%AD%90%E5%9F%BA%E7%A1%80/" class="category-chain-item">电子基础</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/kukuBlog.github.io/tags/%E5%8E%9F%E5%88%9B/">#原创</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>Electronic circuit</div>
+      <div>https://kukutx.github.io/kukuBlog.github.io/it/2022/09/26/%E3%80%8AElectronic%20circuit%E3%80%8B/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>kukutx</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>26 settembre 2022</div>
+        </div>
+      
+      
+      <div class="license-meta-item">
+        <div>许可协议</div>
+        <div>
+          
+            
+            
+              <a target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+              <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                <i class="iconfont icon-by"></i>
+              </span>
+              </a>
+            
+          
+        </div>
+      </div>
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/kukuBlog.github.io/it/2022/09/27/%E3%80%8APWM%E3%80%8B/" title="PWM">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">PWM</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/kukuBlog.github.io/it/2022/09/15/%E3%80%8AResistor%E3%80%8B/" title="Resistor">
+                        <span class="hidden-mobile">Resistor</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  <article id="comments" lazyload>
+    
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#comments', function() {
+      var light = 'github-light';
+      var dark = 'github-dark';
+      var schema = document.documentElement.getAttribute('data-user-color-scheme');
+      if (schema === 'dark') {
+        schema = dark;
+      } else {
+        schema = light;
+      }
+      window.UtterancesThemeLight = light;
+      window.UtterancesThemeDark = dark;
+      var s = document.createElement('script');
+      s.setAttribute('src', 'https://utteranc.es/client.js');
+      s.setAttribute('repo', 'Kukutx/commit-utterances');
+      s.setAttribute('issue-term', 'pathname');
+      
+      s.setAttribute('label', 'utterances');
+      
+      s.setAttribute('theme', schema);
+      s.setAttribute('crossorigin', 'anonymous');
+      document.getElementById('comments').appendChild(s);
+    })
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+  </article>
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header"><i class="iconfont icon-list"></i>&nbsp;目录</p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> <div style="font-size: 0.85rem"> <span id="timeDate">载入天数...</span> <span id="times">载入时分秒...</span> <script src="js/duration.js"></script> </div> 
+    </div>
+  
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.0/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/kukuBlog.github.io/js/events.js" ></script>
+<script  src="/kukuBlog.github.io/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+  
+    <script  src="/kukuBlog.github.io/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.18.0/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      headingSelector : CONFIG.toc.headingSelector || 'h1,h2,h3,h4,h5,h6',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      collapseDepth   : CONFIG.toc.collapseDepth || 0,
+      scrollSmooth    : true,
+      headingsOffset  : -boardTop
+    });
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+  });
+</script>
+
+
+  <script>
+  (function() {
+    var enableLang = CONFIG.code_language.enable && CONFIG.code_language.default;
+    var enableCopy = CONFIG.copy_btn;
+    if (!enableLang && !enableCopy) {
+      return;
+    }
+
+    function getBgClass(ele) {
+      return Fluid.utils.getBackgroundLightness(ele) >= 0 ? 'code-widget-light' : 'code-widget-dark';
+    }
+
+    var copyTmpl = '';
+    copyTmpl += '<div class="code-widget">';
+    copyTmpl += 'LANG';
+    copyTmpl += '</div>';
+    jQuery('.markdown-body pre').each(function() {
+      var $pre = jQuery(this);
+      if ($pre.find('code.mermaid').length > 0) {
+        return;
+      }
+      if ($pre.find('span.line').length > 0) {
+        return;
+      }
+
+      var lang = '';
+
+      if (enableLang) {
+        lang = CONFIG.code_language.default;
+        if ($pre[0].children.length > 0 && $pre[0].children[0].classList.length >= 2 && $pre.children().hasClass('hljs')) {
+          lang = $pre[0].children[0].classList[1];
+        } else if ($pre[0].getAttribute('data-language')) {
+          lang = $pre[0].getAttribute('data-language');
+        } else if ($pre.parent().hasClass('sourceCode') && $pre[0].children.length > 0 && $pre[0].children[0].classList.length >= 2) {
+          lang = $pre[0].children[0].classList[1];
+          $pre.parent().addClass('code-wrapper');
+        } else if ($pre.parent().hasClass('markdown-body') && $pre[0].classList.length === 0) {
+          $pre.wrap('<div class="code-wrapper"></div>');
+        }
+        lang = lang.toUpperCase().replace('NONE', CONFIG.code_language.default);
+      }
+      $pre.append(copyTmpl.replace('LANG', lang).replace('code-widget">',
+        getBgClass($pre[0]) + (enableCopy ? ' code-widget copy-btn" data-clipboard-snippet><i class="iconfont icon-copy"></i>' : ' code-widget">')));
+
+      if (enableCopy) {
+        Fluid.utils.createScript('https://lib.baomitu.com/clipboard.js/2.0.10/clipboard.min.js', function() {
+          var clipboard = new window.ClipboardJS('.copy-btn', {
+            target: function(trigger) {
+              var nodes = trigger.parentNode.childNodes;
+              for (var i = 0; i < nodes.length; i++) {
+                if (nodes[i].tagName === 'CODE') {
+                  return nodes[i];
+                }
+              }
+            }
+          });
+          clipboard.on('success', function(e) {
+            e.clearSelection();
+            e.trigger.innerHTML = e.trigger.innerHTML.replace('icon-copy', 'icon-success');
+            setTimeout(function() {
+              e.trigger.innerHTML = e.trigger.innerHTML.replace('icon-success', 'icon-copy');
+            }, 2000);
+          });
+        });
+      }
+    });
+  })();
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/4.3.1/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script  src="/kukuBlog.github.io/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+  
+<script src="/kukuBlog.github.io/js/DynamicLine.js"></script>
+<script src="//cdn.jsdelivr.net/gh/EmoryHuang/BlogBeautify@1.1/snowflake.js"></script>
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/kukuBlog.github.io/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+<script src="/kukuBlog.github.io/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"debug":false,"model":{"jsonPath":"/kukuBlog.github.io/live2dw/assets/nico.model.json"},"display":{"position":"right","width":150,"height":300},"mobile":{"show":true},"react":{"opacity":0.7},"log":false});</script></body>
+</html>
